@@ -2,7 +2,7 @@
 junit = "4.13.2"
 robolectric = "4.18.1"
 agp = "8.13.2"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 coreKtx = "1.18.0"
 lifecycle = "2.10.0"
 activityCompose = "1.13.0"
